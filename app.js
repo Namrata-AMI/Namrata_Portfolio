@@ -24,15 +24,7 @@ app.get("/", (req, res) => {
     res.render("lists/index.ejs");
 });
 
-// WORKS PAGE
-app.get("/works", (req, res) => {
-    res.render("lists/works.ejs");
-});
 
-// ABOUT PAGE
-app.get("/about", (req, res) => {
-    res.render("lists/about.ejs");
-});
 
 // CONTACT PAGE
 app.get("/contact", (req, res) => {
