@@ -30,7 +30,7 @@ const LOGO_MOVE_START = 4.0;
 const LOGO_MOVE_END = 6.0;
 
 const DESKTOP_TEXT_DELAY = 6.2;
-const MOBILE_TEXT_DELAY = 4.2;
+const MOBILE_TEXT_DELAY = 0.15;
 
 const BRAND_REVEAL_DURATION = 850;
 
@@ -465,6 +465,10 @@ function createMote(canvas) {
         brandRevealed = true;
 
         brand.style.visibility = "visible";
+
+        if (window.matchMedia("(max-width: 650px)").matches) {
+        brand.classList.add("mobile-revealed");
+}
 
         requestAnimationFrame(() => {
 
