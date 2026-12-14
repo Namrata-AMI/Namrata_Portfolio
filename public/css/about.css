@@ -1,0 +1,304 @@
+
+/* =========================================
+   ABOUT SECTION — GRIT BY NAMRATA
+========================================= */
+
+.about-section {
+    position: relative;
+    padding: 130px 7%;
+    background: #0b0b0b;
+    color: #f5f5f5;
+}
+
+/* TOP LINE */
+
+.about-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #292929;
+    color: #858585;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+/* MAIN LAYOUT */
+
+.about-main {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 12%;
+    padding: 100px 0 90px;
+}
+
+/* INTRODUCTION */
+
+.about-eyebrow {
+    display: block;
+    margin-bottom: 28px;
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.about-intro h2 {
+    max-width: 700px;
+    margin: 0 0 35px;
+    font-size: clamp(45px, 6vw, 82px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+
+.about-intro h2 span {
+    color: #929292;
+}
+
+.about-intro p {
+    max-width: 520px;
+    margin: 0 0 18px;
+    color: #929292;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* RIGHT DETAILS */
+
+.about-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-detail-item {
+    display: grid;
+    grid-template-columns: 35px 1fr;
+    gap: 20px;
+    padding: 28px 0;
+    border-bottom: 1px solid #292929;
+}
+
+.about-detail-item:first-child {
+    border-top: 1px solid #292929;
+}
+
+.about-detail-item > span {
+    padding-top: 5px;
+    color: #777;
+    font-size: 10px;
+}
+
+.about-detail-item h3 {
+    margin: 0 0 12px;
+    color: #f5f5f5;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.about-detail-item p {
+    max-width: 330px;
+    margin: 0;
+    color: #858585;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* TOOLS */
+
+.about-tools {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+    padding-top: 28px;
+    border-top: 1px solid #292929;
+}
+
+.about-tools > span {
+    color: #858585;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    padding-top: 12px;
+}
+
+.about-tools-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.about-tools-list span {
+    padding: 11px 17px;
+    border: 1px solid #333;
+    border-radius: 2px;
+    color: #c5c5c5;
+    font-size: 11px;
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.about-tools-list span:hover {
+    background: #f5f5f5;
+    border-color: #f5f5f5;
+    color: #0b0b0b;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+
+    .about-section {
+        padding: 100px 6%;
+    }
+
+    .about-main {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 70px 0;
+    }
+
+    .about-intro h2 {
+        max-width: 650px;
+    }
+
+    .about-tools {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .about-section {
+        padding: 85px 6%;
+    }
+
+    .about-topline {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .about-main {
+        padding: 60px 0;
+        gap: 45px;
+    }
+
+    .about-intro h2 {
+        font-size: clamp(40px, 11vw, 58px);
+    }
+
+    .about-intro p {
+        font-size: 13px;
+    }
+
+    .about-detail-item {
+        gap: 12px;
+    }
+
+    .about-detail-item h3 {
+        font-size: 17px;
+    }
+
+    .about-tools-list {
+        gap: 8px;
+    }
+
+    .about-tools-list span {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+/* =========================================
+   MANIFESTO — SCROLLING TYPOGRAPHY
+========================================= */
+
+.manifesto-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 35px 6%;
+    background: #f3f3f0;
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.manifesto-topline,
+.manifesto-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.manifesto-topline {
+    padding-bottom: 18px;
+    border-bottom: 1px solid #d4d4d0;
+}
+
+.manifesto-content {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    padding: 90px 0;
+}
+
+.manifesto-text {
+    margin: 0;
+    font-size: clamp(55px, 9.2vw, 130px);
+    line-height: 1.08;
+    letter-spacing: -0.065em;
+    font-weight: 400;
+}
+
+.manifesto-word {
+    display: inline-block;
+    margin-right: 0.16em;
+    opacity: 0.12;
+    transform: translateY(25px);
+    will-change: opacity, transform;
+}
+
+.manifesto-bottom {
+    padding-top: 18px;
+    border-top: 1px solid #d4d4d0;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .manifesto-section {
+        min-height: 90vh;
+        padding: 25px 6%;
+    }
+
+    .manifesto-topline,
+    .manifesto-bottom {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .manifesto-content {
+        padding: 70px 0;
+    }
+
+    .manifesto-text {
+        font-size: clamp(48px, 12vw, 75px);
+        line-height: 1.15;
+    }
+}
