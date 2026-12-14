@@ -15,7 +15,9 @@ app.use(express.static(path.join(__dirname, "public")));
 
 // Current Page
 app.use((req, res, next) => {
-    res.locals.currentPage = req.path === "/" ? "home" : req.path.slice(1);
+    res.locals.currentPage =
+        req.path === "/" ? "home" : req.path.slice(1);
+
     next();
 });
 
@@ -24,25 +26,15 @@ app.get("/", (req, res) => {
     res.render("lists/index.ejs");
 });
 
-
-
 // CONTACT PAGE
 app.get("/contact", (req, res) => {
     res.render("lists/contact.ejs");
 });
-
-
-
-
 
 // 404 PAGE
 app.use((req, res) => {
     res.status(404).send("404 — Page Not Found");
 });
 
-// SERVER
-const PORT = 8080;
-
-app.listen(PORT, () => {
-    console.log(`Server is running at http://localhost:${PORT}`);
-});
+// Export Express App for Vercel
+module.exports = app;
