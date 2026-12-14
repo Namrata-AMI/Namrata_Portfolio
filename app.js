@@ -36,5 +36,12 @@ app.use((req, res) => {
     res.status(404).send("404 — Page Not Found");
 });
 
-// Export Express App for Vercel
+if (require.main === module) {
+    const PORT = process.env.PORT || 8080;
+
+    app.listen(PORT, () => {
+        console.log(`Server is running at http://localhost:${PORT}`);
+    });
+}
+
 module.exports = app;
